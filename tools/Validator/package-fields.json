@@ -391,6 +391,7 @@
       "CardPaddingRight": "value",
       "CardWidth": "value",
       "CountdownBarColor": "value",
+      "DetailsProviderIconPlacement": "value",
       "DetailsRarityPlacement": "value",
       "EntranceMotion": "value",
       "ExitMotion": "value",
