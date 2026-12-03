@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-03T02:06:39Z",
-  "commit": "d58a8fe7ecd3e3a6503b368a73577a53df1e592a",
+  "generated": "2026-12-03T23:44:54Z",
+  "commit": "56d172e8721065e82504cd5d7769804f3ad8aab7",
   "repository": "justin-delano/PlayniteAchievements-Workshop",
   "items": [
     {
@@ -46,6 +46,53 @@
         "cover": null,
         "readme": "https://cdn.jsdelivr.net/gh/justin-delano/PlayniteAchievements-Workshop@fd9fdf57ed575e5daf5cff98299d21f3e63f217c/notifications/simple/README.md",
         "folder": "https://github.com/justin-delano/PlayniteAchievements-Workshop/tree/main/notifications/simple"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "notifications/simple-2-0",
+      "kind": "NotificationStyle",
+      "name": "Simple 2.0",
+      "description": "A new version of simple notification",
+      "author": "NinjaShadic17",
+      "ownerHash": "899e5e57a7d6024bafc742001b8d3e85ac6ed908fa4b7280775edaf1f7894f3e",
+      "maintainers": [],
+      "version": "1.0.0",
+      "license": "CC-BY-4.0",
+      "tags": [
+        "2-0"
+      ],
+      "minPluginVersion": "4.0.0",
+      "created": "2026-12-03",
+      "updated": "2026-12-03",
+      "contents": {
+        "toastStyle": true,
+        "frameStyle": false,
+        "toastTemplate": false,
+        "frameTemplate": false,
+        "images": 0,
+        "kindStyles": 0
+      },
+      "package": {
+        "file": "simple-2-0-1.0.0.panotif",
+        "formatKind": "PlayniteAchievements.NotificationStyle",
+        "formatVersion": 4,
+        "sizeBytes": 779,
+        "sha256": "9de4c9da98ffa20474733695cfccc95d79c1e6d7225962112fafd2d965ff1649",
+        "release": {
+          "tag": "notifications/simple-2-0",
+          "url": "https://github.com/justin-delano/PlayniteAchievements-Workshop/releases/download/notifications/simple-2-0/simple-2-0-1.0.0.panotif"
+        }
+      },
+      "preview": "preview.png",
+      "cover": "cover.png",
+      "readme": "README.md",
+      "urls": {
+        "package": "https://github.com/justin-delano/PlayniteAchievements-Workshop/releases/download/notifications/simple-2-0/simple-2-0-1.0.0.panotif",
+        "preview": "https://cdn.jsdelivr.net/gh/justin-delano/PlayniteAchievements-Workshop@56d172e8721065e82504cd5d7769804f3ad8aab7/notifications/simple-2-0/preview.png",
+        "cover": "https://cdn.jsdelivr.net/gh/justin-delano/PlayniteAchievements-Workshop@56d172e8721065e82504cd5d7769804f3ad8aab7/notifications/simple-2-0/cover.png",
+        "readme": "https://cdn.jsdelivr.net/gh/justin-delano/PlayniteAchievements-Workshop@56d172e8721065e82504cd5d7769804f3ad8aab7/notifications/simple-2-0/README.md",
+        "folder": "https://github.com/justin-delano/PlayniteAchievements-Workshop/tree/main/notifications/simple-2-0"
       }
     },
     {

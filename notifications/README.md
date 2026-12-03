@@ -3,9 +3,10 @@
 
 Looks for the unlock notification: colors, layout, badges, backgrounds, and optionally a custom template. Install from the Workshop in Playnite, or download the `.panotif` from the item's release and import it under Settings > Notifications > Appearance.
 
-2 item(s), most installed first.
+3 item(s), most installed first.
 
 | | Name | Author | Version | Installs | Likes | Updated |
 |---|---|---|---|---:|---:|---|
-| <img src="steamstation-5/cover.png" width="120"> | [Steamstation 5](steamstation-5/) | Luxas | 1.0.1 | 408 | 34 | 2026-10-07 |
-| <img src="simple/preview.png" width="120"> | [Simple](simple/) | NinjaShadic17 | 1.0.0 | 32 | 2 | 2026-11-08 |
+| <img src="steamstation-5/cover.png" width="120"> | [Steamstation 5](steamstation-5/) | Luxas | 1.0.1 | 411 | 34 | 2026-10-07 |
+| <img src="simple/preview.png" width="120"> | [Simple](simple/) | NinjaShadic17 | 1.0.0 | 33 | 2 | 2026-11-08 |
+| <img src="simple-2-0/cover.png" width="120"> | [Simple 2.0](simple-2-0/) | NinjaShadic17 | 1.0.0 | 0 | 0 | 2026-12-03 |
