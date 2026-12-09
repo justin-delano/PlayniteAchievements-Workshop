@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-09T18:31:34Z",
-  "commit": "296987c2746e0833036caf143131fcc09517ce55",
+  "generated": "2026-12-09T20:31:43Z",
+  "commit": "eb873400f05ed5fbbff4c4b2beed7497f32a5b4a",
   "repository": "justin-delano/PlayniteAchievements-Workshop",
   "items": [
     {
@@ -2650,6 +2650,73 @@
         "cover": "https://cdn.jsdelivr.net/gh/justin-delano/PlayniteAchievements-Workshop@6591bdfd6cf01fdd1fb37becfb13f49e594ad735/game-data/name-the-legend-of-zelda-twilight-princess/the-legend-of-zelda-twilight-princess-dusklight/cover.png",
         "readme": "https://cdn.jsdelivr.net/gh/justin-delano/PlayniteAchievements-Workshop@6591bdfd6cf01fdd1fb37becfb13f49e594ad735/game-data/name-the-legend-of-zelda-twilight-princess/the-legend-of-zelda-twilight-princess-dusklight/README.md",
         "folder": "https://github.com/justin-delano/PlayniteAchievements-Workshop/tree/main/game-data/name-the-legend-of-zelda-twilight-princess/the-legend-of-zelda-twilight-princess-dusklight"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "game-data/name-tomodachi-life-living-the-dream/tomodachi-life-living-the-dream-achievement-set",
+      "kind": "GameCustomData",
+      "name": "Tomodachi Life: Living the Dream - Achievement Set",
+      "description": "Achievements are the trophies you can get ingame and the completion of the catalog",
+      "author": "SpakoLP",
+      "ownerHash": "d80b29f71c92f4dd7dc0252ac543a8989848a542d0ea0e85beb8595d05287c14",
+      "maintainers": [],
+      "version": "1.0.0",
+      "license": "CC-BY-4.0",
+      "tags": [
+        "nintendo",
+        "achievements",
+        "tomodachi-live"
+      ],
+      "minPluginVersion": "4.2.0",
+      "created": "2026-12-09",
+      "updated": "2026-12-09",
+      "game": {
+        "name": "Tomodachi Life: Living the Dream",
+        "platform": "Nintendo Switch",
+        "keys": [
+          {
+            "name": "Tomodachi Life: Living the Dream",
+            "platform": "Nintendo Switch"
+          }
+        ]
+      },
+      "contents": {
+        "achievementIcons": 0,
+        "lockedIcons": 0,
+        "customAchievements": 21,
+        "achievementOverrides": 21,
+        "categoryAssignments": 21,
+        "categories": 3,
+        "categoryImages": 2,
+        "capstones": 1,
+        "notes": 0,
+        "achievementOrder": false,
+        "notificationStyle": false,
+        "manualLink": false,
+        "metadataLinks": 0,
+        "imageFiles": 23
+      },
+      "package": {
+        "file": "tomodachi-life-living-the-dream-achievement-set-1.0.0.pa",
+        "formatKind": "PlayniteAchievements.GameCustomData",
+        "formatVersion": 9,
+        "sizeBytes": 1044208,
+        "sha256": "152c8e2f2eed23f9f9ad7636a1367b26f6b3a535c60aa3278494b60034b04961",
+        "release": {
+          "tag": "game-data/name-tomodachi-life-living-the-dream/tomodachi-life-living-the-dream-achievement-set",
+          "url": "https://github.com/justin-delano/PlayniteAchievements-Workshop/releases/download/game-data/name-tomodachi-life-living-the-dream/tomodachi-life-living-the-dream-achievement-set/tomodachi-life-living-the-dream-achievement-set-1.0.0.pa"
+        }
+      },
+      "preview": "preview.png",
+      "cover": "cover.jpg",
+      "readme": "README.md",
+      "urls": {
+        "package": "https://github.com/justin-delano/PlayniteAchievements-Workshop/releases/download/game-data/name-tomodachi-life-living-the-dream/tomodachi-life-living-the-dream-achievement-set/tomodachi-life-living-the-dream-achievement-set-1.0.0.pa",
+        "preview": "https://cdn.jsdelivr.net/gh/justin-delano/PlayniteAchievements-Workshop@eb873400f05ed5fbbff4c4b2beed7497f32a5b4a/game-data/name-tomodachi-life-living-the-dream/tomodachi-life-living-the-dream-achievement-set/preview.png",
+        "cover": "https://cdn.jsdelivr.net/gh/justin-delano/PlayniteAchievements-Workshop@eb873400f05ed5fbbff4c4b2beed7497f32a5b4a/game-data/name-tomodachi-life-living-the-dream/tomodachi-life-living-the-dream-achievement-set/cover.jpg",
+        "readme": "https://cdn.jsdelivr.net/gh/justin-delano/PlayniteAchievements-Workshop@eb873400f05ed5fbbff4c4b2beed7497f32a5b4a/game-data/name-tomodachi-life-living-the-dream/tomodachi-life-living-the-dream-achievement-set/README.md",
+        "folder": "https://github.com/justin-delano/PlayniteAchievements-Workshop/tree/main/game-data/name-tomodachi-life-living-the-dream/tomodachi-life-living-the-dream-achievement-set"
       }
     },
     {
