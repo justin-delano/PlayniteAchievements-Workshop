@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-09T07:34:23Z",
-  "commit": "4134d2e3e9a9d444e13abc83d9ae80a751f620ef",
+  "generated": "2026-12-09T16:05:07Z",
+  "commit": "15254baa7984880c78c33001fb0174a30a5553dc",
   "repository": "justin-delano/PlayniteAchievements-Workshop",
   "items": [
     {
@@ -1176,6 +1176,75 @@
         "cover": "https://cdn.jsdelivr.net/gh/justin-delano/PlayniteAchievements-Workshop@66db02edad8e74c75fd53444c329ac5fd0dd94af/game-data/name-jusant/jusant/cover.jpg",
         "readme": "https://cdn.jsdelivr.net/gh/justin-delano/PlayniteAchievements-Workshop@66db02edad8e74c75fd53444c329ac5fd0dd94af/game-data/name-jusant/jusant/README.md",
         "folder": "https://github.com/justin-delano/PlayniteAchievements-Workshop/tree/main/game-data/name-jusant/jusant"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "game-data/name-kirby-air-riders/kirby-air-riders-achievement-set",
+      "kind": "GameCustomData",
+      "name": "Kirby Air Riders - Achievement Set",
+      "description": "All available milestones were set as an reachable achievement and can be accessed ingame.",
+      "author": "Kirby Air Riders - Achievement Set",
+      "ownerHash": "d80b29f71c92f4dd7dc0252ac543a8989848a542d0ea0e85beb8595d05287c14",
+      "maintainers": [],
+      "version": "1.0.0",
+      "license": "CC-BY-4.0",
+      "tags": [
+        "achievements",
+        "nintendo",
+        "achievement",
+        "achievement-set",
+        "kirby-air-riders"
+      ],
+      "minPluginVersion": "4.2.0",
+      "created": "2026-12-09",
+      "updated": "2026-12-09",
+      "game": {
+        "name": "Kirby Air Riders",
+        "platform": "Nintendo Switch 2",
+        "keys": [
+          {
+            "name": "Kirby Air Riders",
+            "platform": "Nintendo Switch 2"
+          }
+        ]
+      },
+      "contents": {
+        "achievementIcons": 0,
+        "lockedIcons": 0,
+        "customAchievements": 92,
+        "achievementOverrides": 92,
+        "categoryAssignments": 92,
+        "categories": 10,
+        "categoryImages": 9,
+        "capstones": 1,
+        "notes": 0,
+        "achievementOrder": true,
+        "notificationStyle": false,
+        "manualLink": false,
+        "metadataLinks": 0,
+        "imageFiles": 101
+      },
+      "package": {
+        "file": "kirby-air-riders-achievement-set-1.0.0.pa",
+        "formatKind": "PlayniteAchievements.GameCustomData",
+        "formatVersion": 9,
+        "sizeBytes": 2157450,
+        "sha256": "2b344243b60c3afcba9b6209751e55ca452d9c919a1621a3a255705a005c4c93",
+        "release": {
+          "tag": "game-data/name-kirby-air-riders/kirby-air-riders-achievement-set",
+          "url": "https://github.com/justin-delano/PlayniteAchievements-Workshop/releases/download/game-data/name-kirby-air-riders/kirby-air-riders-achievement-set/kirby-air-riders-achievement-set-1.0.0.pa"
+        }
+      },
+      "preview": "preview.png",
+      "cover": "cover.png",
+      "readme": "README.md",
+      "urls": {
+        "package": "https://github.com/justin-delano/PlayniteAchievements-Workshop/releases/download/game-data/name-kirby-air-riders/kirby-air-riders-achievement-set/kirby-air-riders-achievement-set-1.0.0.pa",
+        "preview": "https://cdn.jsdelivr.net/gh/justin-delano/PlayniteAchievements-Workshop@15254baa7984880c78c33001fb0174a30a5553dc/game-data/name-kirby-air-riders/kirby-air-riders-achievement-set/preview.png",
+        "cover": "https://cdn.jsdelivr.net/gh/justin-delano/PlayniteAchievements-Workshop@15254baa7984880c78c33001fb0174a30a5553dc/game-data/name-kirby-air-riders/kirby-air-riders-achievement-set/cover.png",
+        "readme": "https://cdn.jsdelivr.net/gh/justin-delano/PlayniteAchievements-Workshop@15254baa7984880c78c33001fb0174a30a5553dc/game-data/name-kirby-air-riders/kirby-air-riders-achievement-set/README.md",
+        "folder": "https://github.com/justin-delano/PlayniteAchievements-Workshop/tree/main/game-data/name-kirby-air-riders/kirby-air-riders-achievement-set"
       }
     },
     {
