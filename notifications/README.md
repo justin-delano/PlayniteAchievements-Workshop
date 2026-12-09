@@ -7,6 +7,6 @@ Looks for the unlock notification: colors, layout, badges, backgrounds, and opti
 
 | | Name | Author | Version | Installs | Likes | Updated |
 |---|---|---|---|---:|---:|---|
-| <img src="steamstation-5/cover.png" width="120"> | [Steamstation 5](steamstation-5/) | Luxas | 1.0.1 | 435 | 36 | 2026-10-07 |
+| <img src="steamstation-5/cover.png" width="120"> | [Steamstation 5](steamstation-5/) | Luxas | 1.0.1 | 437 | 36 | 2026-10-07 |
 | <img src="simple/preview.png" width="120"> | [Simple](simple/) | NinjaShadic17 | 1.0.0 | 35 | 2 | 2026-11-08 |
 | <img src="simple-2-0/cover.png" width="120"> | [Simple 2.0](simple-2-0/) | NinjaShadic17 | 1.0.1 | 3 | 2 | 2026-12-09 |

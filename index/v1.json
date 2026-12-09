@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-09T16:32:02Z",
-  "commit": "c57b65be0e3f940c7a87af64878d91a663a5d3c6",
+  "generated": "2026-12-09T18:31:34Z",
+  "commit": "296987c2746e0833036caf143131fcc09517ce55",
   "repository": "justin-delano/PlayniteAchievements-Workshop",
   "items": [
     {
@@ -1184,7 +1184,7 @@
       "kind": "GameCustomData",
       "name": "Kirby Air Riders - Achievement Set",
       "description": "All available milestones were set as an reachable achievement and can be accessed ingame.",
-      "author": "Kirby Air Riders - Achievement Set",
+      "author": "SpakoLP",
       "ownerHash": "d80b29f71c92f4dd7dc0252ac543a8989848a542d0ea0e85beb8595d05287c14",
       "maintainers": [],
       "version": "1.0.0",

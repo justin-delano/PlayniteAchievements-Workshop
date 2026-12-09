@@ -5,4 +5,4 @@ Platform: Nintendo Switch 2
 
 | | Name | Author | Version | Customizes | Installs | Likes | Updated |
 |---|---|---|---|---|---:|---:|---|
-| <img src="kirby-air-riders-achievement-set/cover.png" width="120"> | [Kirby Air Riders - Achievement Set](kirby-air-riders-achievement-set/) | Kirby Air Riders - Achievement Set | 1.0.0 | 92 custom achievements, 10 categories, 1 capstones, 92 overrides, order | 0 | 1 | 2026-12-09 |
+| <img src="kirby-air-riders-achievement-set/cover.png" width="120"> | [Kirby Air Riders - Achievement Set](kirby-air-riders-achievement-set/) | SpakoLP | 1.0.0 | 92 custom achievements, 10 categories, 1 capstones, 92 overrides, order | 0 | 1 | 2026-12-09 |
