@@ -5,4 +5,4 @@ Platform: Nintendo Switch
 
 | | Name | Author | Version | Customizes | Installs | Likes | Updated |
 |---|---|---|---|---|---:|---:|---|
-| <img src="tomodachi-life-living-the-dream-achievement-set/cover.jpg" width="120"> | [Tomodachi Life: Living the Dream - Achievement Set](tomodachi-life-living-the-dream-achievement-set/) | SpakoLP | 1.0.0 | 21 custom achievements, 3 categories, 1 capstones, 21 overrides | 0 | 0 | 2026-12-09 |
+| <img src="tomodachi-life-living-the-dream-achievement-set/cover.jpg" width="120"> | [Tomodachi Life: Living the Dream - Achievement Set](tomodachi-life-living-the-dream-achievement-set/) | SpakoLP | 1.0.0 | 21 custom achievements, 3 categories, 1 capstones, 21 overrides | 1 | 1 | 2026-12-09 |
