@@ -5,4 +5,4 @@ Platform: Nintendo Switch
 
 | | Name | Author | Version | Customizes | Installs | Likes | Updated |
 |---|---|---|---|---|---:|---:|---|
-| <img src="super-mario-galaxy-2/cover.png" width="120"> | [Super Mario Galaxy 2](super-mario-galaxy-2/) | IggniFyre | 1.0.0 | 23 custom achievements | 8 | 2 | 2026-11-01 |
+| <img src="super-mario-galaxy-2/cover.png" width="120"> | [Super Mario Galaxy 2](super-mario-galaxy-2/) | IggniFyre | 1.0.0 | 23 custom achievements | 9 | 2 | 2026-11-01 |
