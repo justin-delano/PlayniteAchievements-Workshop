@@ -9,4 +9,4 @@ Showcase page layouts: which widgets, where, and how their grids are set up. Ins
 |---|---|---|---|---:|---:|---|
 | <img src="synkro-s-trophy-showcase/preview.png" width="120"> | [Synkro's Trophy Showcase](synkro-s-trophy-showcase/) | Synkro | 1.0.0 | 78 | 8 | 2026-10-16 |
 | <img src="global-stats-dashboard/cover.png" width="120"> | [Global Stats Dashboard](global-stats-dashboard/) | ariesps | 1.0.0 | 29 | 3 | 2026-11-25 |
-| <img src="individual-stats/cover.png" width="120"> | [Individual Stats](individual-stats/) | ariesps | 1.0.0 | 25 | 2 | 2026-11-25 |
+| <img src="individual-stats/cover.png" width="120"> | [Individual Stats](individual-stats/) | ariesps | 1.0.0 | 26 | 2 | 2026-11-25 |
