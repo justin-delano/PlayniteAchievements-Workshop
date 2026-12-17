@@ -7,14 +7,14 @@
   "author": "NinjaShadic17",
   "ownerHash": "899e5e57a7d6024bafc742001b8d3e85ac6ed908fa4b7280775edaf1f7894f3e",
   "maintainers": [],
-  "version": "1.0.1",
+  "version": "1.0.2",
   "license": "CC-BY-4.0",
   "tags": [
     "2-0"
   ],
   "minPluginVersion": "4.0.0",
   "created": "2026-12-03",
-  "updated": "2026-12-09",
+  "updated": "2026-12-17",
   "contents": {
     "toastStyle": true,
     "frameStyle": false,
@@ -24,14 +24,14 @@
     "kindStyles": 0
   },
   "package": {
-    "file": "simple-2-0-1.0.1.panotif",
+    "file": "simple-2-0-1.0.2.panotif",
     "formatKind": "PlayniteAchievements.NotificationStyle",
     "formatVersion": 4,
     "sizeBytes": 781,
-    "sha256": "08c38a1541ed1a61ed8829d750942e1b25ea7df7d013946949435796e408e7e0",
+    "sha256": "e52ace7535516da035b603c88a429743e73666e23cc67f7c680b5d12cdace733",
     "release": {
       "tag": "notifications/simple-2-0",
-      "url": "https://github.com/justin-delano/PlayniteAchievements-Workshop/releases/download/notifications/simple-2-0/simple-2-0-1.0.1.panotif"
+      "url": "https://github.com/justin-delano/PlayniteAchievements-Workshop/releases/download/notifications/simple-2-0/simple-2-0-1.0.2.panotif"
     }
   },
   "preview": "preview.png",
