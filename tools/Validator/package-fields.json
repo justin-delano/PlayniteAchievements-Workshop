@@ -226,6 +226,8 @@
     },
     "GameNotificationAppearanceOverride": {
       "FrameUseThemeStyling": "value",
+      "FullscreenFrameUseThemeStyling": "value",
+      "FullscreenToastUseThemeStyling": "value",
       "Style": "NotificationStyleSettings",
       "ToastUseThemeStyling": "value"
     },
@@ -351,9 +353,21 @@
       "CommonPath": "value",
       "CompletionPath": "value",
       "RarePath": "value",
+      "TrophyBronzePath": "value",
+      "TrophyGoldPath": "value",
+      "TrophyPlatinumPath": "value",
+      "TrophySilverPath": "value",
       "UltraRarePath": "value",
       "UncommonPath": "value"
     },
+    "NotificationCell": {
+      "Frame": "NotificationSurfaceStyle",
+      "Owned": {
+        "list": "ValueTuple`2"
+      },
+      "Toast": "NotificationSurfaceStyle"
+    },
+    "NotificationEdgeSlot": {},
     "NotificationHeaderTextSettings": {
       "CompletionHeader": "value",
       "CompletionTitle": "value",
@@ -361,6 +375,31 @@
       "FriendUnlockHeaderFormat": "value",
       "ProgressHeader": "value",
       "UnlockHeader": "value"
+    },
+    "NotificationKindLayout": {
+      "Frame": {
+        "list": "NotificationSlotEntry"
+      },
+      "FrameEdited": "value",
+      "RarityEffects": "value",
+      "Toast": {
+        "list": "NotificationSlotEntry"
+      },
+      "ToastEdited": "value"
+    },
+    "NotificationSlotEntry": {
+      "Alignment": "value",
+      "Data": {
+        "list": "value"
+      },
+      "Fonts": {
+        "list": "NotificationTextFont"
+      },
+      "Items": {
+        "list": "value"
+      },
+      "Offset": "value",
+      "Slot": "value"
     },
     "NotificationStylePortableFile": {
       "HasFrame": "value",
@@ -370,15 +409,35 @@
       "Version": "value"
     },
     "NotificationStyleSettings": {
+      "Cells": {
+        "map": "NotificationCell"
+      },
       "Frame": "NotificationSurfaceStyle",
       "FrameBackgroundImagePath": "value",
+      "KindLayouts": {
+        "map": "NotificationKindLayout"
+      },
       "KindStyles": {
         "map": "NotificationStyleSettings"
+      },
+      "OwnedSections": {
+        "list": "value"
       },
       "Toast": "NotificationSurfaceStyle",
       "ToastBackgroundImagePath": "value"
     },
     "NotificationSurfaceStyle": {
+      "AccentColor": "value",
+      "AccentGradient": "value",
+      "AccentGradientColor": "value",
+      "AccentGradientDirection": "value",
+      "ArtCornerRadius": "value",
+      "BackgroundColor": "value",
+      "BackgroundGradient": "value",
+      "BackgroundGradientColor": "value",
+      "BackgroundGradientDirection": "value",
+      "BackgroundImagePath": "value",
+      "BackgroundOpacity": "value",
       "BadgeImages": "NotificationBadgeImageSet",
       "BlurBackground": "value",
       "BlurStrength": "value",
@@ -387,38 +446,71 @@
       "BodyFontFamily": "value",
       "BodyFontSize": "value",
       "CardHeight": "value",
+      "CardPaddingBottom": "value",
       "CardPaddingLeft": "value",
       "CardPaddingRight": "value",
+      "CardPaddingTop": "value",
+      "CardSpacing": "value",
       "CardWidth": "value",
+      "ColorBackground": "value",
+      "CompactPreviewPictureSize": "value",
+      "CornerRadius": "value",
       "CountdownBarColor": "value",
+      "DescriptionTextColor": "value",
+      "DescriptionTextColorMode": "value",
+      "DetailsGameArtSide": "value",
       "DetailsProviderIconPlacement": "value",
       "DetailsRarityPlacement": "value",
+      "EdgeSlotBottom": "NotificationEdgeSlot",
+      "EdgeSlotLeft": "NotificationEdgeSlot",
+      "EdgeSlotRight": "NotificationEdgeSlot",
+      "EdgeSlotTop": "NotificationEdgeSlot",
       "EntranceMotion": "value",
       "ExitMotion": "value",
+      "ExpandArrowPlacement": "value",
+      "ExpandHintPlacement": "value",
       "ExpandIndicator": "value",
+      "ExpandMarkColor": "value",
       "ExpandedBackground": "value",
       "ExpandedBackgroundImagePath": "value",
+      "ExpandedBackgroundOpacity": "value",
+      "ExpandedBlur": "value",
+      "ExpandedColor": "value",
       "ExpandedElements": {
         "list": "value"
       },
+      "ExpandedGradient": "value",
+      "ExpandedGradientColor": "value",
+      "ExpandedGradientDirection": "value",
+      "ExpandedPaddingBottom": "value",
       "ExpandedPaddingLeft": "value",
       "ExpandedPaddingRight": "value",
+      "ExpandedPaddingTop": "value",
       "FontFamily": "value",
       "FrameVignette": "value",
       "FrameVignetteStrength": "value",
+      "GameArtImage": "value",
+      "GameArtSize": "value",
       "GameCategoryEmphasis": "value",
       "GameCategoryFontFamily": "value",
       "GameCategoryFontSize": "value",
+      "GameCategoryTextColor": "value",
+      "GameCategoryTextColorMode": "value",
       "HeaderEmphasis": "value",
       "HeaderFontFamily": "value",
       "HeaderFontSize": "value",
+      "HeaderTextColor": "value",
+      "HeaderTextColorMode": "value",
       "HeaderTexts": "NotificationHeaderTextSettings",
+      "HorizontalOffset": "value",
+      "IconCornerRadius": "value",
       "IconSize": "value",
       "ImageKeyframeMs": "value",
       "ImageShadowOffset": "value",
       "ImageShadowOpacity": "value",
       "InlineGameRarityBadge": "value",
       "InlineRarityBadge": "value",
+      "ItemPadding": "value",
       "LineOrder": {
         "list": "value"
       },
@@ -430,7 +522,11 @@
       "ProgressEmphasis": "value",
       "ProgressFontFamily": "value",
       "ProgressFontSize": "value",
+      "ProgressRarityEffects": "value",
+      "ProgressTextColor": "value",
+      "ProgressTextColorMode": "value",
       "ProviderIconPlacement": "value",
+      "ProviderIconRing": "value",
       "ProviderIconSize": "value",
       "RarityBadgeSize": "value",
       "RarityColoredName": "value",
@@ -438,11 +534,18 @@
       "RarityFontFamily": "value",
       "RarityFontSize": "value",
       "RarityPercentUnderBadge": "value",
+      "RarityTextColor": "value",
+      "RarityTextColorMode": "value",
       "RightRarityBadge": "value",
+      "SectionPadding": "value",
+      "Shape": "value",
       "ShowAccentStrip": "value",
       "ShowCategory": "value",
       "ShowCountdownBar": "value",
       "ShowDescription": "value",
+      "ShowExpandArrow": "value",
+      "ShowExpandHint": "value",
+      "ShowGameArt": "value",
       "ShowGameName": "value",
       "ShowHeader": "value",
       "ShowIcon": "value",
@@ -452,12 +555,53 @@
       "ShowRarityGlow": "value",
       "ShowRarityPercent": "value",
       "ShowUnlockTime": "value",
+      "Slots": {
+        "list": "NotificationSlotEntry"
+      },
       "TextShadowOffset": "value",
       "TextShadowOpacity": "value",
       "TitleEmphasis": "value",
       "TitleFontFamily": "value",
       "TitleFontSize": "value",
-      "TitleLineOffset": "value"
+      "TitleLineOffset": "value",
+      "TitleTextColor": "value",
+      "TitleTextColorMode": "value",
+      "UseGameBackground": "value",
+      "Variants": {
+        "map": "NotificationVariantLook"
+      },
+      "VerticalOffset": "value",
+      "ViewButtonSize": "value"
+    },
+    "NotificationTextFont": {
+      "Color": "value",
+      "ColorMode": "value",
+      "Emphasis": "value",
+      "Family": "value",
+      "Size": "value"
+    },
+    "NotificationVariantLook": {
+      "AccentColor": "value",
+      "AccentGradient": "value",
+      "AccentGradientColor": "value",
+      "AccentGradientDirection": "value",
+      "BackgroundColor": "value",
+      "BackgroundGradient": "value",
+      "BackgroundGradientColor": "value",
+      "BackgroundGradientDirection": "value",
+      "BackgroundImagePath": "value",
+      "BlurBackground": "value",
+      "BlurStrength": "value",
+      "BlurTintOpacity": "value",
+      "ColorBackground": "value",
+      "ExpandedBackground": "value",
+      "ExpandedBackgroundImagePath": "value",
+      "ExpandedColor": "value",
+      "ExpandedGradient": "value",
+      "ExpandedGradientColor": "value",
+      "ExpandedGradientDirection": "value",
+      "FrameVignette": "value",
+      "FrameVignetteStrength": "value"
     },
     "PortableGameKey": {
       "Name": "value",
@@ -555,11 +699,18 @@
       "Profile": "ShowcaseProfileSettings"
     },
     "UnlockSoundPackFile": {
+      "Cells": {
+        "map": "value"
+      },
       "Kind": "value",
       "Slots": {
         "map": "value"
       },
       "Version": "value"
+    },
+    "ValueTuple`2": {
+      "Item1": "value",
+      "Item2": "value"
     }
   }
 }
