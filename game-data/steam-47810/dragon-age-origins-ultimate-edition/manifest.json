@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "game-data/steam-47810/dragon-age-origins-ultimate-edition",
+  "kind": "GameCustomData",
+  "name": "Dragon Age: Origins - Ultimate Edition",
+  "description": "Achievements of \"Dragon Age: Origins - Ultimate Edition\"",
+  "author": "Nicolaus",
+  "ownerHash": "d4b57965482389f5b7f9ecd73ff3f4a879d304b9131e45bd984d7e707692d518",
+  "maintainers": [],
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "tags": [],
+  "minPluginVersion": "4.2.0",
+  "created": "2026-12-25",
+  "updated": "2026-12-25",
+  "game": {
+    "name": "Dragon Age: Origins - Ultimate Edition",
+    "platform": "PC (Windows)",
+    "keys": [
+      {
+        "providerKey": "Steam",
+        "providerGameId": 47810,
+        "name": "Dragon Age: Origins - Ultimate Edition",
+        "platform": "PC (Windows)"
+      },
+      {
+        "name": "Dragon Age: Origins - Ultimate Edition",
+        "platform": "PC (Windows)"
+      }
+    ]
+  },
+  "contents": {
+    "achievementIcons": 0,
+    "lockedIcons": 0,
+    "customAchievements": 109,
+    "achievementOverrides": 26,
+    "categoryAssignments": 26,
+    "categories": 9,
+    "categoryImages": 0,
+    "capstones": 0,
+    "notes": 0,
+    "achievementOrder": false,
+    "notificationStyle": false,
+    "manualLink": false,
+    "metadataLinks": 0,
+    "imageFiles": 109
+  },
+  "package": {
+    "file": "dragon-age-origins-ultimate-edition-1.0.0.pa",
+    "formatKind": "PlayniteAchievements.GameCustomData",
+    "formatVersion": 9,
+    "sizeBytes": 390727,
+    "sha256": "7116f710152c879b76ebe649dbab24d0c382a5829ec805df5f657a9795d7c845",
+    "release": {
+      "tag": "game-data/steam-47810/dragon-age-origins-ultimate-edition",
+      "url": "https://github.com/justin-delano/PlayniteAchievements-Workshop/releases/download/game-data/steam-47810/dragon-age-origins-ultimate-edition/dragon-age-origins-ultimate-edition-1.0.0.pa"
+    }
+  },
+  "preview": "preview.png",
+  "cover": "cover.jpg",
+  "readme": "README.md"
+}
