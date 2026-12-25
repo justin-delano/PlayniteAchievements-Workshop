@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-25T22:30:33Z",
-  "commit": "3239ecf897078075c0b65965b20db42bc09544d2",
+  "generated": "2026-12-25T22:39:47Z",
+  "commit": "f922aef9d5a4e8bae035241d7303c2d4adc7e3e2",
   "repository": "justin-delano/PlayniteAchievements-Workshop",
   "items": [
     {
@@ -3945,7 +3945,7 @@
       "urls": {
         "package": "https://github.com/justin-delano/PlayniteAchievements-Workshop/releases/download/game-data/steam-47810/dragon-age-origins-ultimate-edition/dragon-age-origins-ultimate-edition-1.0.0.pa",
         "preview": "https://cdn.jsdelivr.net/gh/justin-delano/PlayniteAchievements-Workshop@3239ecf897078075c0b65965b20db42bc09544d2/game-data/steam-47810/dragon-age-origins-ultimate-edition/preview.png",
-        "cover": "https://cdn.jsdelivr.net/gh/justin-delano/PlayniteAchievements-Workshop@3239ecf897078075c0b65965b20db42bc09544d2/game-data/steam-47810/dragon-age-origins-ultimate-edition/cover.jpg",
+        "cover": "https://cdn.jsdelivr.net/gh/justin-delano/PlayniteAchievements-Workshop@f922aef9d5a4e8bae035241d7303c2d4adc7e3e2/game-data/steam-47810/dragon-age-origins-ultimate-edition/cover.jpg",
         "readme": "https://cdn.jsdelivr.net/gh/justin-delano/PlayniteAchievements-Workshop@3239ecf897078075c0b65965b20db42bc09544d2/game-data/steam-47810/dragon-age-origins-ultimate-edition/README.md",
         "folder": "https://github.com/justin-delano/PlayniteAchievements-Workshop/tree/main/game-data/steam-47810/dragon-age-origins-ultimate-edition"
       }

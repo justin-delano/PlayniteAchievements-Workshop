@@ -5,4 +5,4 @@ Platform: PC (Windows)
 
 | | Name | Author | Version | Customizes | Installs | Likes | Updated |
 |---|---|---|---|---|---:|---:|---|
-| <img src="dragon-age-origins-ultimate-edition/cover.jpg" width="120"> | [Dragon Age: Origins - Ultimate Edition](dragon-age-origins-ultimate-edition/) | Nicolaus | 1.0.0 | 109 custom achievements, 9 categories, 26 overrides | 0 | 0 | 2026-12-25 |
+| <img src="dragon-age-origins-ultimate-edition/cover.jpg" width="120"> | [Dragon Age: Origins - Ultimate Edition](dragon-age-origins-ultimate-edition/) | Nicolaus | 1.0.0 | 109 custom achievements, 9 categories, 26 overrides | 0 | 1 | 2026-12-25 |
